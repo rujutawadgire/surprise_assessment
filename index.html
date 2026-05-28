@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        // answer 1 = function
+
+        // answer 2 = undefined
+
+        // answer 3 = arguments
+
+        // answer 4 = anonymous function
+
+        // answer 5 = a) =>
+
+        // answer 6 = b) 5 
+
+        // answer 7 = IIFE
+
+        // answer 8 = callback function
+
+        // answer 9 = function expression
+
+        // answer 10 = object
+
+        // ******************************************
+
+        // section B 
+
+        // 1 = Hello Pratik
+
+        // 2 = 30
+
+        // 3 = Javascript
+
+        // 4 = Frontend
+        //     Frontend
+
+        // 5
+        // console.log(typeof null); = object
+        // console.log(typeof 100); = number
+        // console.log(typeof true); = boolean 
+
+        
+        // ***********************************************
+
+        // section C
+
+        // 1 = string
+
+        // 2 = number
+
+        // 3 = boolean
+
+        // 4 = undefined
+
+        // 5 = array
+
+        // 6 = object
+
+        // 7 = object
+
+
+        // ***********************************************
+
+        // Section D
+
+        // 1 
+
+        function greetings(){
+            console.log("Welcome to Javascript");
+        }
+        greetings()
+
+        // 2 
+
+        function sum(a,b){
+            return a+b;
+        }
+        console.log(sum(10,20))
+
+        // 3
+
+        function check(number){
+
+            if (number % 2 ==0){
+                console.log("Even number");
+            }
+            else{
+                console.log("odd number");
+            }
+        }
+        check(70);
+        check(81);
+
+
+        // 4
+        const multiply = (p,q) =>{
+            return p*q;
+        }
+        console.log(multiply(10,20));
+
+
+        // 5
+
+        const table=(num)=>{
+            for(let i=1; i<=10; i++){
+
+                console.log(`${num*i}`);
+            }
+        }
+        table(5);
+
+
+        // 6
+
+        function square(r){
+
+            return r*r;
+        }
+        console.log(square(8));
+
+        // 7
+
+        function random(){
+
+            console.log("hello random");
+        }
+
+        function example(callback){
+            callback()
+
+            console.log("example");
+        }
+        example(random);
+
+
+        // ***************************************
+
+        // 1 = () is missing after function name and function has not called
+        // correction 
+        function demo(){
+            console.log("Hello");
+        }
+        demo();
+
+
+        // 2 = {} is missing 
+        // correction
+        // const sum=(a,b)=>{
+        //     return a+b;
+        // }
+        // console.log(sum(2+3));
+
+        // 3 = 
+        // correction 
+        function test(a,b) {
+            console.log(a+b);
+        }
+        test(4,5)
+
+
+        // **************************************************
+
+
+        // section F
+
+        // 1 
+
+        function salarycalculator(salary, leaves){
+            if (leaves>0 ){
+                let deduct= leaves *500;
+
+                console.log(`${salary-deduct}`);
+            }
+            else{
+                console.log(`${salary}`)
+            }
+        }
+        salarycalculator(30000,1)
+
+
+        // 2
+
+        function studentresult(marks){
+            if(marks>35){
+                console.log("You are Pass");
+            }
+            else{
+                console.log("You are fail");
+            }
+        }
+        studentresult(68);
+        studentresult(32);
+
+
+        // 3
+
+        function mobileotp(num){
+
+            console.log("Your OTP is :" +num);
+        }
+        mobileotp(4567);
+        mobileotp(12234);
+
+        // 4
+
+        function greet(name="Guest"){
+            console.log("Hello " + name);
+        }
+        greet("Rujuta")
+        greet("speedup")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>
